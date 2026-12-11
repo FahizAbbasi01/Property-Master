@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Property Master — Muhammad Umar Ibrahim</title>
-<meta name="claude:search" content="A 3D digital visiting card for Property Master, a real estate consultancy in Bahria Nasheman, Lahore. Visitors scroll around a realistic 3D white villa at dusk while a business card flips, browse a 3D gallery of Lahore landmarks, and see services, areas covered and the office address with call, WhatsApp and map buttons. Navy, white and gold luxury style, like an interactive business card or real estate landing page.">
+<meta name="claude:search" content="A 3D digital visiting card for Property Master, a real estate consultancy in Bahria Nasheman, Lahore. Visitors scroll around a realistic 3D white villa at dusk while a business card flips, browse a 3D gallery of Lahore landmark photographs, and see services, areas covered and the office address with call, WhatsApp and map buttons. Navy, white and gold luxury style, like an interactive business card or real estate landing page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Great+Vibes&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -114,6 +114,9 @@ h2{font:700 clamp(30px,5vw,48px)/1.08 Cinzel,serif;margin:0 0 12px;text-wrap:bal
 .sl{flex:0 0 min(640px,78vw);scroll-snap-align:center;margin:0;transform-style:preserve-3d;transition:transform .25s ease-out,filter .25s}
 .sl .ph{position:relative;aspect-ratio:3/2;border-radius:22px;overflow:hidden;box-shadow:0 40px 70px -30px rgba(0,0,0,.9),0 0 0 1px rgba(242,214,138,.35)}
 .sl svg{display:block;width:100%;height:100%}
+.sl .real{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1;background:#0c1d47}
+.sl .ph::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;box-shadow:inset 0 -80px 80px -40px rgba(5,12,34,.55);border-radius:22px}
+.cr{display:block;margin-top:4px;font-size:13px;color:#8f93a8;text-decoration:none}.cr:hover{color:#f2d68a;text-decoration:underline}
 .sl figcaption{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:16px}
 .sl figcaption b{font:700 22px Cinzel,serif;color:#fff}
 .sl figcaption span{color:#b9b6ad}
@@ -128,7 +131,7 @@ h2{font:700 clamp(30px,5vw,48px)/1.08 Cinzel,serif;margin:0 0 12px;text-wrap:bal
       <div class="nav"><button id="pv" aria-label="Previous picture">‹</button><button id="nx" aria-label="Next picture">›</button></div></div>
     <div class="gal" id="gal" tabindex="0" aria-label="Lahore gallery">
 
-      <figure class="sl"><div class="ph"><svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice">
+      <figure class="sl"><div class="ph"><img class="real" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Minar_e_Pakistan_2021.jpg?width=1280" alt="Minar-e-Pakistan, Lahore" onerror="this.remove()"><svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice">
         <defs>
           <linearGradient id="skyA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#20356f"/><stop offset=".45" stop-color="#8f6a8e"/><stop offset=".75" stop-color="#ef9a5c"/><stop offset="1" stop-color="#fbd38d"/></linearGradient>
           <radialGradient id="sunA" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff6d8"/><stop offset=".35" stop-color="#ffd27a" stop-opacity=".8"/><stop offset="1" stop-color="#ff9a4a" stop-opacity="0"/></radialGradient>
@@ -152,9 +155,9 @@ h2{font:700 clamp(30px,5vw,48px)/1.08 Cinzel,serif;margin:0 0 12px;text-wrap:bal
         <g fill="#24361f"><circle cx="60" cy="318" r="26"/><circle cx="96" cy="322" r="20"/><circle cx="520" cy="316" r="28"/><circle cx="560" cy="322" r="20"/><circle cx="470" cy="324" r="16"/></g>
         <path d="M0 360q300-20 600 0" stroke="#e6c88f" stroke-width="2" fill="none" opacity=".35"/>
         <g stroke="#2a1f30" stroke-width="1.6" fill="none"><path d="M140 140l6 4 6-4M160 128l5 3 5-3M470 90l5 3 5-3"/></g>
-      </svg></div><figcaption><b>Minar-e-Pakistan</b><span>Greater Iqbal Park</span></figcaption></figure>
+      </svg></div><figcaption><b>Minar-e-Pakistan</b><span>Greater Iqbal Park</span></figcaption><a class="cr" href="https://commons.wikimedia.org/wiki/File:Minar_e_Pakistan_2021.jpg" target="_blank" rel="noopener">Photo via Wikimedia Commons</a></figure>
 
-      <figure class="sl"><div class="ph"><svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice">
+      <figure class="sl"><div class="ph"><img class="real" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Badshahi_Mosque_July_1_2005_pic32_by_Ali_Imran_(1).jpg?width=1280" alt="Badshahi Mosque, Lahore" onerror="this.remove()"><svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice">
         <defs>
           <linearGradient id="skyB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1640"/><stop offset=".55" stop-color="#2b3d86"/><stop offset="1" stop-color="#d48a6a"/></linearGradient>
           <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9643f"/><stop offset="1" stop-color="#7d3322"/></linearGradient>
@@ -182,9 +185,9 @@ h2{font:700 clamp(30px,5vw,48px)/1.08 Cinzel,serif;margin:0 0 12px;text-wrap:bal
         <rect y="274" width="600" height="126" fill="url(#water)"/>
         <g transform="translate(0 548) scale(1 -1)" opacity=".28"><use href="#mosque"/><use href="#mn" x="96"/><use href="#mn" x="504"/></g>
         <g stroke="#ffd79a" stroke-width="1.5" opacity=".5"><path d="M260 300h80M270 320h60M240 340h120M280 362h40"/></g>
-      </svg></div><figcaption><b>Badshahi Mosque</b><span>Walled City, Lahore</span></figcaption></figure>
+      </svg></div><figcaption><b>Badshahi Mosque</b><span>Walled City, Lahore</span></figcaption><a class="cr" href="https://commons.wikimedia.org/wiki/File:Badshahi_Mosque_July_1_2005_pic32_by_Ali_Imran_(1).jpg" target="_blank" rel="noopener">Photo: Ali Imran, CC BY-SA 2.5, via Wikimedia Commons</a></figure>
 
-      <figure class="sl"><div class="ph"><svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice">
+      <figure class="sl"><div class="ph"><img class="real" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Lahore_Fort_view_from_Baradari.jpg?width=1280" alt="Lahore Fort seen from the Hazuri Bagh baradari" onerror="this.remove()"><svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice">
         <defs>
           <linearGradient id="skyC" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5d86c4"/><stop offset=".7" stop-color="#bcd4ec"/><stop offset="1" stop-color="#f4e6cf"/></linearGradient>
           <linearGradient id="fort" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d48455"/><stop offset="1" stop-color="#8e4a2c"/></linearGradient>
@@ -202,7 +205,9 @@ h2{font:700 clamp(30px,5vw,48px)/1.08 Cinzel,serif;margin:0 0 12px;text-wrap:bal
         <rect y="330" width="600" height="70" fill="#6f8a4a"/><rect y="330" width="600" height="8" fill="#e8d5b3"/>
         <path d="M260 400l20-62h40l20 62z" fill="#e2cfaa"/>
         <g fill="#3d5a2a"><circle cx="40" cy="330" r="30"/><circle cx="560" cy="328" r="32"/></g>
-      </svg></div><figcaption><b>Lahore Fort</b><span>Alamgiri Gate</span></figcaption></figure>
+      </svg></div><figcaption><b>Lahore Fort</b><span>Alamgiri Gate</span></figcaption><a class="cr" href="https://commons.wikimedia.org/wiki/File:Lahore_Fort_view_from_Baradari.jpg" target="_blank" rel="noopener">Photo via Wikimedia Commons</a></figure>
+
+      <figure class="sl"><div class="ph"><img class="real" loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Shalamar_Garden_July_14_2005-South_wall_pavilion_with_fountains.jpg?width=1280" alt="Shalimar Gardens, Lahore" onerror="this.remove()"><svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="skyE" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6d97cf"/><stop offset="1" stop-color="#f1e3c6"/></linearGradient></defs><rect width="600" height="400" fill="url(#skyE)"/><rect x="120" y="170" width="360" height="110" fill="#e9dccb"/><g fill="#b9573a"><rect x="150" y="200" width="40" height="80" rx="20"/><rect x="230" y="200" width="40" height="80" rx="20"/><rect x="330" y="200" width="40" height="80" rx="20"/><rect x="410" y="200" width="40" height="80" rx="20"/></g><rect y="280" width="600" height="120" fill="#5b8fb8"/><g stroke="#fff" stroke-width="3" opacity=".8"><path d="M200 330v-40M300 330v-50M400 330v-40"/></g><g fill="#3d6b33"><circle cx="60" cy="270" r="40"/><circle cx="540" cy="270" r="40"/></g></svg></div><figcaption><b>Shalimar Gardens</b><span>Mughal gardens, Lahore</span></figcaption><a class="cr" href="https://commons.wikimedia.org/wiki/File:Shalamar_Garden_July_14_2005-South_wall_pavilion_with_fountains.jpg" target="_blank" rel="noopener">Photo via Wikimedia Commons</a></figure>
 
       <figure class="sl"><div class="ph"><svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice">
         <defs>
@@ -230,7 +235,7 @@ h2{font:700 clamp(30px,5vw,48px)/1.08 Cinzel,serif;margin:0 0 12px;text-wrap:bal
       </svg></div><figcaption><b>Your new home</b><span>Bahria Nasheman living</span></figcaption></figure>
     </div>
     <div class="dots" id="dots"></div>
-    <p style="font-size:13px;color:#8a8aa0;text-align:center;margin:18px 0 0">Illustrations of Lahore landmarks. Real photographs can be added.</p>
+    <p style="font-size:13px;color:#8a8aa0;text-align:center;margin:18px 0 0">Photographs from Wikimedia Commons, used under their free licences. Tap a credit to see the original.</p>
   </div>
 </section>
 
